@@ -20,22 +20,24 @@ export const metadata: Metadata = {
 
 const Footer = () => {
   return (
-    <a href="index.html">
-    <img src={`assets/images/logo-dark.png`} className="h-8"/>
+    <a href="/">
+      {/* ❗ image removed temporarily because the file doesn't exist yet */}
+      {/* <img src="/assets/images/logo-dark.png" alt="logo" className="h-8" /> */}
+      <></>
     </a>
-  )
-}
+  );
+};
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-          {children}
-          <Footer/>
+        {children}
+        <Footer />
       </body>
     </html>
   );
